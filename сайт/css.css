@@ -1,0 +1,22 @@
+.pupupu
+{
+    display: flex;
+    gap: 20px;
+    position: relative;
+    justify-content: center;
+}
+body {
+  background-image: linear-gradient(to top, #ff9a9e, #772f1d);
+  background-attachment: fixed;
+}
+#countrybtn{
+    position: absolute;
+    flex-direction: column;
+    bottom: 20%;
+}
+.golova
+{
+
+    flex-direction: column;
+    text-align: center;
+}
